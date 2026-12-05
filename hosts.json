@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "rev": "7530f3f80bd8b2133f351f19624d740bc7fe8c25",
+  "rev": "f5496d96f65e7b3c784707624545d7e4c9fa8dfb",
   "hosts": {
     "mistylake": {
-      "outPath": "/nix/store/mz7mxsz57331ay317zayx6b2spgsggsk-nixos-system-mistylake-26.11.20261121.2786a2a",
-      "rev": "7530f3f80bd8b2133f351f19624d740bc7fe8c25"
+      "outPath": "/nix/store/szvpj65w21bblird5776zv7dgns4fqls-nixos-system-mistylake-26.11.20261121.2786a2a",
+      "rev": "f5496d96f65e7b3c784707624545d7e4c9fa8dfb"
     },
     "mistypuddle": {
-      "outPath": "/nix/store/idlvd6pd7kqnxn2chpx4z89rqql0a0av-nixos-system-mistypuddle-26.11.20261121.2786a2a",
-      "rev": "4eaa9b2fc0f83aa1cb064592b6adcf1056740e27"
+      "outPath": "/nix/store/msq9acg46v1apr5i7idgp2acivly1zi3-nixos-system-mistypuddle-26.11.20261121.2786a2a",
+      "rev": "f5496d96f65e7b3c784707624545d7e4c9fa8dfb"
     },
     "mistyriver": {
-      "outPath": "/nix/store/vyd09kdrjy2p1a7fhav2fy5sba9hcb8z-nixos-system-mistyriver-26.11.20261121.2786a2a",
-      "rev": "7530f3f80bd8b2133f351f19624d740bc7fe8c25"
+      "outPath": "/nix/store/pcasxm5f1737yk04y46qcnyp3kh4la5k-nixos-system-mistyriver-26.11.20261121.2786a2a",
+      "rev": "f5496d96f65e7b3c784707624545d7e4c9fa8dfb"
     }
   }
 }
