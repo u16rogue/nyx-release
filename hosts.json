@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "rev": "ead0e98f10b0d15645ff6ee78afae78fc8c5bd8f",
+  "rev": "32adaf313d6922267e8d9eef443047f6a7cec7e7",
   "hosts": {
     "mistylake": {
-      "outPath": "/nix/store/8bkh8abc8s0clr6i7vn2qa5cvn3clyvj-nixos-system-mistylake-27.05.20261216.23bf328",
-      "rev": "ead0e98f10b0d15645ff6ee78afae78fc8c5bd8f"
+      "outPath": "/nix/store/bap4f92k8d65dyz3r0k0sdx3wrxsxp6x-nixos-system-mistylake-27.05.20261216.23bf328",
+      "rev": "32adaf313d6922267e8d9eef443047f6a7cec7e7"
     },
     "mistypuddle": {
       "outPath": "/nix/store/bwrkm5n8r82ahhmhgwcdy90dllpa3bsv-nixos-system-mistypuddle-27.05.20261216.23bf328",
       "rev": "ead0e98f10b0d15645ff6ee78afae78fc8c5bd8f"
     },
     "mistyriver": {
-      "outPath": "/nix/store/6fcdv9mby90hbln4947ngdi8yfairj1w-nixos-system-mistyriver-27.05.20261216.23bf328",
-      "rev": "ead0e98f10b0d15645ff6ee78afae78fc8c5bd8f"
+      "outPath": "/nix/store/x4w6idahx6j3d0xrwggslrbkr5l1l0vr-nixos-system-mistyriver-27.05.20261216.23bf328",
+      "rev": "32adaf313d6922267e8d9eef443047f6a7cec7e7"
     }
   }
 }
